@@ -16,5 +16,3 @@ The model adapts its response based on the prompt. The first prompt results in a
 ## Notes
 The API request was successfully implemented. However, an "insufficient quota" error was encountered, which indicates that the request reached the API but could not be processed due to account limitations.
 
-## How to Run
-1. Install dependencies:
